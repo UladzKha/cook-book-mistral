@@ -1,0 +1,3550 @@
+{
+  "as_of": "2026-11-01",
+  "customers": [
+    {
+      "id": "C-01",
+      "transactions": [
+        {
+          "amount": 229.49,
+          "currency": "EUR",
+          "date": "2026-09-03",
+          "id": "C-01-T001",
+          "type": "card_payment"
+        },
+        {
+          "amount": 311.05,
+          "currency": "EUR",
+          "date": "2026-09-06",
+          "id": "C-01-T002",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 11.95,
+          "currency": "EUR",
+          "date": "2026-09-09",
+          "id": "C-01-T003",
+          "type": "card_payment"
+        },
+        {
+          "amount": 138.19,
+          "currency": "EUR",
+          "date": "2026-09-09",
+          "id": "C-01-T004",
+          "type": "cash_out"
+        },
+        {
+          "amount": 153.82,
+          "currency": "EUR",
+          "date": "2026-09-13",
+          "id": "C-01-T005",
+          "type": "card_payment"
+        },
+        {
+          "amount": 933.16,
+          "currency": "EUR",
+          "date": "2026-09-14",
+          "id": "C-01-T006",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 170.83,
+          "currency": "EUR",
+          "date": "2026-09-14",
+          "id": "C-01-T007",
+          "type": "card_payment"
+        },
+        {
+          "amount": 114.12,
+          "currency": "EUR",
+          "date": "2026-09-16",
+          "id": "C-01-T008",
+          "type": "card_payment"
+        },
+        {
+          "amount": 523.09,
+          "currency": "EUR",
+          "date": "2026-09-16",
+          "id": "C-01-T009",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 292.51,
+          "currency": "EUR",
+          "date": "2026-09-30",
+          "id": "C-01-T010",
+          "type": "cash_out"
+        },
+        {
+          "amount": 126.38,
+          "currency": "EUR",
+          "date": "2026-10-04",
+          "id": "C-01-T011",
+          "type": "card_payment"
+        },
+        {
+          "amount": 58.07,
+          "currency": "EUR",
+          "date": "2026-10-05",
+          "id": "C-01-T012",
+          "type": "card_payment"
+        },
+        {
+          "amount": 53.85,
+          "currency": "EUR",
+          "date": "2026-10-11",
+          "id": "C-01-T013",
+          "type": "cash_out"
+        },
+        {
+          "amount": 9450.0,
+          "currency": "EUR",
+          "date": "2026-10-12",
+          "id": "C-01-T014",
+          "type": "cash_in"
+        },
+        {
+          "amount": 9720.5,
+          "currency": "EUR",
+          "date": "2026-10-15",
+          "id": "C-01-T015",
+          "type": "cash_in"
+        },
+        {
+          "amount": 126.47,
+          "currency": "EUR",
+          "date": "2026-10-18",
+          "id": "C-01-T016",
+          "type": "card_payment"
+        },
+        {
+          "amount": 9380.25,
+          "currency": "EUR",
+          "date": "2026-10-18",
+          "id": "C-01-T017",
+          "type": "cash_in"
+        },
+        {
+          "amount": 98.01,
+          "currency": "EUR",
+          "date": "2026-10-19",
+          "id": "C-01-T018",
+          "type": "card_payment"
+        },
+        {
+          "amount": 316.02,
+          "currency": "EUR",
+          "date": "2026-10-26",
+          "id": "C-01-T019",
+          "type": "cash_in"
+        },
+        {
+          "amount": 3604.53,
+          "currency": "EUR",
+          "date": "2026-10-28",
+          "id": "C-01-T020",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 28.57,
+          "currency": "EUR",
+          "date": "2026-10-31",
+          "id": "C-01-T021",
+          "type": "cash_out"
+        },
+        {
+          "amount": 76.0,
+          "currency": "EUR",
+          "date": "2026-10-31",
+          "id": "C-01-T022",
+          "type": "card_payment"
+        }
+      ]
+    },
+    {
+      "id": "C-02",
+      "transactions": [
+        {
+          "amount": 133.71,
+          "currency": "EUR",
+          "date": "2026-09-04",
+          "id": "C-02-T001",
+          "type": "card_payment"
+        },
+        {
+          "amount": 160.58,
+          "currency": "EUR",
+          "date": "2026-09-05",
+          "id": "C-02-T002",
+          "type": "cash_out"
+        },
+        {
+          "amount": 1264.4,
+          "currency": "EUR",
+          "date": "2026-09-07",
+          "id": "C-02-T003",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 223.93,
+          "currency": "EUR",
+          "date": "2026-09-12",
+          "id": "C-02-T004",
+          "type": "card_payment"
+        },
+        {
+          "amount": 9120.0,
+          "currency": "EUR",
+          "date": "2026-09-17",
+          "id": "C-02-T005",
+          "type": "cash_in"
+        },
+        {
+          "amount": 9875.4,
+          "currency": "EUR",
+          "date": "2026-09-22",
+          "id": "C-02-T006",
+          "type": "cash_in"
+        },
+        {
+          "amount": 9640.1,
+          "currency": "EUR",
+          "date": "2026-09-26",
+          "id": "C-02-T007",
+          "type": "cash_in"
+        },
+        {
+          "amount": 167.21,
+          "currency": "EUR",
+          "date": "2026-09-27",
+          "id": "C-02-T008",
+          "type": "cash_out"
+        },
+        {
+          "amount": 130.87,
+          "currency": "EUR",
+          "date": "2026-09-27",
+          "id": "C-02-T009",
+          "type": "card_payment"
+        },
+        {
+          "amount": 285.83,
+          "currency": "EUR",
+          "date": "2026-09-28",
+          "id": "C-02-T010",
+          "type": "cash_out"
+        },
+        {
+          "amount": 38.49,
+          "currency": "EUR",
+          "date": "2026-09-30",
+          "id": "C-02-T011",
+          "type": "card_payment"
+        },
+        {
+          "amount": 9305.75,
+          "currency": "EUR",
+          "date": "2026-10-01",
+          "id": "C-02-T012",
+          "type": "cash_in"
+        },
+        {
+          "amount": 11.72,
+          "currency": "EUR",
+          "date": "2026-10-03",
+          "id": "C-02-T013",
+          "type": "card_payment"
+        },
+        {
+          "amount": 2316.77,
+          "currency": "EUR",
+          "date": "2026-10-05",
+          "id": "C-02-T014",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 274.17,
+          "currency": "EUR",
+          "date": "2026-10-05",
+          "id": "C-02-T015",
+          "type": "cash_out"
+        },
+        {
+          "amount": 405.39,
+          "currency": "EUR",
+          "date": "2026-10-10",
+          "id": "C-02-T016",
+          "type": "cash_in"
+        },
+        {
+          "amount": 1103.68,
+          "currency": "EUR",
+          "date": "2026-10-13",
+          "id": "C-02-T017",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 61.5,
+          "currency": "EUR",
+          "date": "2026-10-21",
+          "id": "C-02-T018",
+          "type": "card_payment"
+        },
+        {
+          "amount": 93.46,
+          "currency": "EUR",
+          "date": "2026-10-22",
+          "id": "C-02-T019",
+          "type": "card_payment"
+        },
+        {
+          "amount": 56.99,
+          "currency": "EUR",
+          "date": "2026-10-30",
+          "id": "C-02-T020",
+          "type": "card_payment"
+        }
+      ]
+    },
+    {
+      "id": "C-03",
+      "transactions": [
+        {
+          "amount": 456.51,
+          "currency": "EUR",
+          "date": "2026-09-04",
+          "id": "C-03-T001",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 87.51,
+          "currency": "EUR",
+          "date": "2026-09-04",
+          "id": "C-03-T002",
+          "type": "card_payment"
+        },
+        {
+          "amount": 495.72,
+          "currency": "EUR",
+          "date": "2026-09-07",
+          "id": "C-03-T003",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 9500.0,
+          "currency": "EUR",
+          "date": "2026-09-07",
+          "id": "C-03-T004",
+          "type": "cash_in"
+        },
+        {
+          "amount": 196.12,
+          "currency": "EUR",
+          "date": "2026-09-10",
+          "id": "C-03-T005",
+          "type": "card_payment"
+        },
+        {
+          "amount": 130.59,
+          "currency": "EUR",
+          "date": "2026-09-11",
+          "id": "C-03-T006",
+          "type": "cash_out"
+        },
+        {
+          "amount": 128.53,
+          "currency": "EUR",
+          "date": "2026-09-12",
+          "id": "C-03-T007",
+          "type": "cash_out"
+        },
+        {
+          "amount": 8.71,
+          "currency": "EUR",
+          "date": "2026-09-13",
+          "id": "C-03-T008",
+          "type": "card_payment"
+        },
+        {
+          "amount": 152.37,
+          "currency": "EUR",
+          "date": "2026-09-16",
+          "id": "C-03-T009",
+          "type": "cash_out"
+        },
+        {
+          "amount": 62.41,
+          "currency": "EUR",
+          "date": "2026-09-17",
+          "id": "C-03-T010",
+          "type": "card_payment"
+        },
+        {
+          "amount": 68.21,
+          "currency": "EUR",
+          "date": "2026-09-19",
+          "id": "C-03-T011",
+          "type": "card_payment"
+        },
+        {
+          "amount": 9650.25,
+          "currency": "EUR",
+          "date": "2026-09-22",
+          "id": "C-03-T012",
+          "type": "cash_in"
+        },
+        {
+          "amount": 259.79,
+          "currency": "EUR",
+          "date": "2026-09-24",
+          "id": "C-03-T013",
+          "type": "cash_out"
+        },
+        {
+          "amount": 190.77,
+          "currency": "EUR",
+          "date": "2026-09-25",
+          "id": "C-03-T014",
+          "type": "card_payment"
+        },
+        {
+          "amount": 148.34,
+          "currency": "EUR",
+          "date": "2026-09-25",
+          "id": "C-03-T015",
+          "type": "card_payment"
+        },
+        {
+          "amount": 209.2,
+          "currency": "EUR",
+          "date": "2026-09-26",
+          "id": "C-03-T016",
+          "type": "card_payment"
+        },
+        {
+          "amount": 1341.65,
+          "currency": "EUR",
+          "date": "2026-09-29",
+          "id": "C-03-T017",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 1390.58,
+          "currency": "EUR",
+          "date": "2026-10-02",
+          "id": "C-03-T018",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 209.93,
+          "currency": "EUR",
+          "date": "2026-10-02",
+          "id": "C-03-T019",
+          "type": "card_payment"
+        },
+        {
+          "amount": 9420.8,
+          "currency": "EUR",
+          "date": "2026-10-07",
+          "id": "C-03-T020",
+          "type": "cash_in"
+        },
+        {
+          "amount": 158.53,
+          "currency": "EUR",
+          "date": "2026-10-13",
+          "id": "C-03-T021",
+          "type": "card_payment"
+        },
+        {
+          "amount": 215.95,
+          "currency": "EUR",
+          "date": "2026-10-18",
+          "id": "C-03-T022",
+          "type": "card_payment"
+        },
+        {
+          "amount": 3928.19,
+          "currency": "EUR",
+          "date": "2026-10-24",
+          "id": "C-03-T023",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 47.29,
+          "currency": "EUR",
+          "date": "2026-10-24",
+          "id": "C-03-T024",
+          "type": "cash_out"
+        },
+        {
+          "amount": 1050.86,
+          "currency": "EUR",
+          "date": "2026-10-28",
+          "id": "C-03-T025",
+          "type": "transfer_out"
+        }
+      ]
+    },
+    {
+      "id": "C-04",
+      "transactions": [
+        {
+          "amount": 180.26,
+          "currency": "EUR",
+          "date": "2026-09-06",
+          "id": "C-04-T001",
+          "type": "cash_out"
+        },
+        {
+          "amount": 233.97,
+          "currency": "EUR",
+          "date": "2026-09-07",
+          "id": "C-04-T002",
+          "type": "card_payment"
+        },
+        {
+          "amount": 1178.27,
+          "currency": "EUR",
+          "date": "2026-09-08",
+          "id": "C-04-T003",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 124.27,
+          "currency": "EUR",
+          "date": "2026-09-08",
+          "id": "C-04-T004",
+          "type": "cash_out"
+        },
+        {
+          "amount": 412.99,
+          "currency": "EUR",
+          "date": "2026-09-11",
+          "id": "C-04-T005",
+          "type": "cash_in"
+        },
+        {
+          "amount": 2578.75,
+          "currency": "EUR",
+          "date": "2026-09-14",
+          "id": "C-04-T006",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 249.38,
+          "currency": "EUR",
+          "date": "2026-09-29",
+          "id": "C-04-T007",
+          "type": "card_payment"
+        },
+        {
+          "amount": 1106.04,
+          "currency": "EUR",
+          "date": "2026-09-30",
+          "id": "C-04-T008",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 181.7,
+          "currency": "EUR",
+          "date": "2026-10-02",
+          "id": "C-04-T009",
+          "type": "card_payment"
+        },
+        {
+          "amount": 151.73,
+          "currency": "EUR",
+          "date": "2026-10-05",
+          "id": "C-04-T010",
+          "type": "card_payment"
+        },
+        {
+          "amount": 21.3,
+          "currency": "EUR",
+          "date": "2026-10-07",
+          "id": "C-04-T011",
+          "type": "card_payment"
+        },
+        {
+          "amount": 132.48,
+          "currency": "EUR",
+          "date": "2026-10-09",
+          "id": "C-04-T012",
+          "type": "card_payment"
+        },
+        {
+          "amount": 2942.48,
+          "currency": "EUR",
+          "date": "2026-10-11",
+          "id": "C-04-T013",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 45.38,
+          "currency": "EUR",
+          "date": "2026-10-14",
+          "id": "C-04-T014",
+          "type": "card_payment"
+        },
+        {
+          "amount": 65.59,
+          "currency": "EUR",
+          "date": "2026-10-15",
+          "id": "C-04-T015",
+          "type": "card_payment"
+        },
+        {
+          "amount": 62.14,
+          "currency": "EUR",
+          "date": "2026-10-16",
+          "id": "C-04-T016",
+          "type": "card_payment"
+        },
+        {
+          "amount": 192.48,
+          "currency": "EUR",
+          "date": "2026-10-20",
+          "id": "C-04-T017",
+          "type": "card_payment"
+        },
+        {
+          "amount": 47.3,
+          "currency": "EUR",
+          "date": "2026-10-26",
+          "id": "C-04-T018",
+          "type": "card_payment"
+        },
+        {
+          "amount": 170.08,
+          "currency": "EUR",
+          "date": "2026-10-28",
+          "id": "C-04-T019",
+          "type": "card_payment"
+        },
+        {
+          "amount": 69.46,
+          "currency": "EUR",
+          "date": "2026-10-30",
+          "id": "C-04-T020",
+          "type": "cash_in"
+        },
+        {
+          "amount": 236.03,
+          "currency": "EUR",
+          "date": "2026-10-31",
+          "id": "C-04-T021",
+          "type": "card_payment"
+        },
+        {
+          "amount": 255.33,
+          "currency": "EUR",
+          "date": "2026-11-01",
+          "id": "C-04-T022",
+          "type": "cash_out"
+        }
+      ]
+    },
+    {
+      "id": "C-05",
+      "transactions": [
+        {
+          "amount": 106.65,
+          "currency": "EUR",
+          "date": "2026-09-03",
+          "id": "C-05-T001",
+          "type": "card_payment"
+        },
+        {
+          "amount": 245.69,
+          "currency": "EUR",
+          "date": "2026-09-07",
+          "id": "C-05-T002",
+          "type": "card_payment"
+        },
+        {
+          "amount": 1254.23,
+          "currency": "EUR",
+          "date": "2026-09-09",
+          "id": "C-05-T003",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 21.49,
+          "currency": "EUR",
+          "date": "2026-09-13",
+          "id": "C-05-T004",
+          "type": "cash_out"
+        },
+        {
+          "amount": 122.9,
+          "currency": "EUR",
+          "date": "2026-09-17",
+          "id": "C-05-T005",
+          "type": "card_payment"
+        },
+        {
+          "amount": 79.99,
+          "currency": "EUR",
+          "date": "2026-09-18",
+          "id": "C-05-T006",
+          "type": "card_payment"
+        },
+        {
+          "amount": 82.37,
+          "currency": "EUR",
+          "date": "2026-09-23",
+          "id": "C-05-T007",
+          "type": "cash_in"
+        },
+        {
+          "amount": 313.76,
+          "currency": "EUR",
+          "date": "2026-09-24",
+          "id": "C-05-T008",
+          "type": "cash_in"
+        },
+        {
+          "amount": 217.77,
+          "currency": "EUR",
+          "date": "2026-10-08",
+          "id": "C-05-T009",
+          "type": "card_payment"
+        },
+        {
+          "amount": 270.25,
+          "currency": "EUR",
+          "date": "2026-10-13",
+          "id": "C-05-T010",
+          "type": "cash_out"
+        },
+        {
+          "amount": 20.96,
+          "currency": "EUR",
+          "date": "2026-10-13",
+          "id": "C-05-T011",
+          "type": "card_payment"
+        },
+        {
+          "amount": 705.48,
+          "currency": "EUR",
+          "date": "2026-10-13",
+          "id": "C-05-T012",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 237.27,
+          "currency": "EUR",
+          "date": "2026-10-17",
+          "id": "C-05-T013",
+          "type": "cash_out"
+        },
+        {
+          "amount": 3355.66,
+          "currency": "EUR",
+          "date": "2026-10-19",
+          "id": "C-05-T014",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 81.84,
+          "currency": "EUR",
+          "date": "2026-10-20",
+          "id": "C-05-T015",
+          "type": "card_payment"
+        },
+        {
+          "amount": 242.3,
+          "currency": "EUR",
+          "date": "2026-10-20",
+          "id": "C-05-T016",
+          "type": "card_payment"
+        },
+        {
+          "amount": 789.78,
+          "currency": "EUR",
+          "date": "2026-10-21",
+          "id": "C-05-T017",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 234.4,
+          "currency": "EUR",
+          "date": "2026-10-22",
+          "id": "C-05-T018",
+          "type": "cash_out"
+        },
+        {
+          "amount": 1381.08,
+          "currency": "EUR",
+          "date": "2026-10-25",
+          "id": "C-05-T019",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 1406.79,
+          "currency": "EUR",
+          "date": "2026-10-31",
+          "id": "C-05-T020",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 67.76,
+          "currency": "EUR",
+          "date": "2026-10-31",
+          "id": "C-05-T021",
+          "type": "card_payment"
+        },
+        {
+          "amount": 3147.88,
+          "currency": "EUR",
+          "date": "2026-11-01",
+          "id": "C-05-T022",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 452.04,
+          "currency": "EUR",
+          "date": "2026-11-01",
+          "id": "C-05-T023",
+          "type": "transfer_out"
+        }
+      ]
+    },
+    {
+      "id": "C-06",
+      "transactions": [
+        {
+          "amount": 358.56,
+          "currency": "EUR",
+          "date": "2026-09-08",
+          "id": "C-06-T001",
+          "type": "cash_in"
+        },
+        {
+          "amount": 156.28,
+          "currency": "EUR",
+          "date": "2026-09-09",
+          "id": "C-06-T002",
+          "type": "cash_out"
+        },
+        {
+          "amount": 148.69,
+          "currency": "EUR",
+          "date": "2026-09-14",
+          "id": "C-06-T003",
+          "type": "card_payment"
+        },
+        {
+          "amount": 201.47,
+          "currency": "EUR",
+          "date": "2026-09-16",
+          "id": "C-06-T004",
+          "type": "card_payment"
+        },
+        {
+          "amount": 1206.68,
+          "currency": "EUR",
+          "date": "2026-09-18",
+          "id": "C-06-T005",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 1174.67,
+          "currency": "EUR",
+          "date": "2026-09-20",
+          "id": "C-06-T006",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 541.05,
+          "currency": "EUR",
+          "date": "2026-09-21",
+          "id": "C-06-T007",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 164.1,
+          "currency": "EUR",
+          "date": "2026-09-21",
+          "id": "C-06-T008",
+          "type": "cash_out"
+        },
+        {
+          "amount": 531.58,
+          "currency": "EUR",
+          "date": "2026-09-27",
+          "id": "C-06-T009",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 274.96,
+          "currency": "EUR",
+          "date": "2026-09-28",
+          "id": "C-06-T010",
+          "type": "cash_out"
+        },
+        {
+          "amount": 269.87,
+          "currency": "EUR",
+          "date": "2026-09-30",
+          "id": "C-06-T011",
+          "type": "cash_out"
+        },
+        {
+          "amount": 412.15,
+          "currency": "EUR",
+          "date": "2026-10-04",
+          "id": "C-06-T012",
+          "type": "cash_in"
+        },
+        {
+          "amount": 247.61,
+          "currency": "EUR",
+          "date": "2026-10-09",
+          "id": "C-06-T013",
+          "type": "card_payment"
+        },
+        {
+          "amount": 27.96,
+          "currency": "EUR",
+          "date": "2026-10-09",
+          "id": "C-06-T014",
+          "type": "cash_out"
+        },
+        {
+          "amount": 649.42,
+          "currency": "EUR",
+          "date": "2026-10-30",
+          "id": "C-06-T015",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 683.26,
+          "currency": "EUR",
+          "date": "2026-10-31",
+          "id": "C-06-T016",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 69.1,
+          "currency": "EUR",
+          "date": "2026-11-01",
+          "id": "C-06-T017",
+          "type": "card_payment"
+        }
+      ]
+    },
+    {
+      "id": "C-07",
+      "transactions": [
+        {
+          "amount": 3578.19,
+          "currency": "EUR",
+          "date": "2026-09-10",
+          "id": "C-07-T001",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 9550.0,
+          "currency": "EUR",
+          "date": "2026-09-12",
+          "id": "C-07-T002",
+          "type": "cash_in"
+        },
+        {
+          "amount": 107.44,
+          "currency": "EUR",
+          "date": "2026-09-14",
+          "id": "C-07-T003",
+          "type": "card_payment"
+        },
+        {
+          "amount": 168.71,
+          "currency": "EUR",
+          "date": "2026-09-14",
+          "id": "C-07-T004",
+          "type": "card_payment"
+        },
+        {
+          "amount": 3750.27,
+          "currency": "EUR",
+          "date": "2026-09-16",
+          "id": "C-07-T005",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 199.62,
+          "currency": "EUR",
+          "date": "2026-09-18",
+          "id": "C-07-T006",
+          "type": "card_payment"
+        },
+        {
+          "amount": 175.35,
+          "currency": "EUR",
+          "date": "2026-09-24",
+          "id": "C-07-T007",
+          "type": "card_payment"
+        },
+        {
+          "amount": 137.47,
+          "currency": "EUR",
+          "date": "2026-09-26",
+          "id": "C-07-T008",
+          "type": "card_payment"
+        },
+        {
+          "amount": 9210.3,
+          "currency": "EUR",
+          "date": "2026-09-27",
+          "id": "C-07-T009",
+          "type": "cash_in"
+        },
+        {
+          "amount": 3238.02,
+          "currency": "EUR",
+          "date": "2026-10-01",
+          "id": "C-07-T010",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 233.65,
+          "currency": "EUR",
+          "date": "2026-10-06",
+          "id": "C-07-T011",
+          "type": "card_payment"
+        },
+        {
+          "amount": 136.29,
+          "currency": "EUR",
+          "date": "2026-10-09",
+          "id": "C-07-T012",
+          "type": "card_payment"
+        },
+        {
+          "amount": 231.24,
+          "currency": "EUR",
+          "date": "2026-10-09",
+          "id": "C-07-T013",
+          "type": "card_payment"
+        },
+        {
+          "amount": 9790.6,
+          "currency": "EUR",
+          "date": "2026-10-11",
+          "id": "C-07-T014",
+          "type": "cash_in"
+        },
+        {
+          "amount": 813.11,
+          "currency": "EUR",
+          "date": "2026-10-12",
+          "id": "C-07-T015",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 86.83,
+          "currency": "EUR",
+          "date": "2026-10-13",
+          "id": "C-07-T016",
+          "type": "cash_in"
+        },
+        {
+          "amount": 215.32,
+          "currency": "EUR",
+          "date": "2026-10-14",
+          "id": "C-07-T017",
+          "type": "card_payment"
+        },
+        {
+          "amount": 105.71,
+          "currency": "EUR",
+          "date": "2026-10-18",
+          "id": "C-07-T018",
+          "type": "cash_in"
+        },
+        {
+          "amount": 2793.36,
+          "currency": "EUR",
+          "date": "2026-10-18",
+          "id": "C-07-T019",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 3819.41,
+          "currency": "EUR",
+          "date": "2026-10-19",
+          "id": "C-07-T020",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 144.95,
+          "currency": "EUR",
+          "date": "2026-10-20",
+          "id": "C-07-T021",
+          "type": "card_payment"
+        },
+        {
+          "amount": 204.95,
+          "currency": "EUR",
+          "date": "2026-10-21",
+          "id": "C-07-T022",
+          "type": "card_payment"
+        },
+        {
+          "amount": 111.24,
+          "currency": "EUR",
+          "date": "2026-10-28",
+          "id": "C-07-T023",
+          "type": "card_payment"
+        },
+        {
+          "amount": 139.2,
+          "currency": "EUR",
+          "date": "2026-10-28",
+          "id": "C-07-T024",
+          "type": "card_payment"
+        },
+        {
+          "amount": 154.19,
+          "currency": "EUR",
+          "date": "2026-10-28",
+          "id": "C-07-T025",
+          "type": "card_payment"
+        },
+        {
+          "amount": 130.55,
+          "currency": "EUR",
+          "date": "2026-10-29",
+          "id": "C-07-T026",
+          "type": "cash_out"
+        },
+        {
+          "amount": 140.01,
+          "currency": "EUR",
+          "date": "2026-10-29",
+          "id": "C-07-T027",
+          "type": "card_payment"
+        },
+        {
+          "amount": 999.6,
+          "currency": "EUR",
+          "date": "2026-10-29",
+          "id": "C-07-T028",
+          "type": "transfer_out"
+        }
+      ]
+    },
+    {
+      "id": "C-08",
+      "transactions": [
+        {
+          "amount": 145.42,
+          "currency": "EUR",
+          "date": "2026-09-05",
+          "id": "C-08-T001",
+          "type": "card_payment"
+        },
+        {
+          "amount": 92.39,
+          "currency": "EUR",
+          "date": "2026-09-06",
+          "id": "C-08-T002",
+          "type": "card_payment"
+        },
+        {
+          "amount": 2074.93,
+          "currency": "EUR",
+          "date": "2026-09-18",
+          "id": "C-08-T003",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 174.09,
+          "currency": "EUR",
+          "date": "2026-09-18",
+          "id": "C-08-T004",
+          "type": "card_payment"
+        },
+        {
+          "amount": 37.66,
+          "currency": "EUR",
+          "date": "2026-09-23",
+          "id": "C-08-T005",
+          "type": "cash_out"
+        },
+        {
+          "amount": 43.78,
+          "currency": "EUR",
+          "date": "2026-09-24",
+          "id": "C-08-T006",
+          "type": "card_payment"
+        },
+        {
+          "amount": 236.78,
+          "currency": "EUR",
+          "date": "2026-09-25",
+          "id": "C-08-T007",
+          "type": "card_payment"
+        },
+        {
+          "amount": 365.52,
+          "currency": "EUR",
+          "date": "2026-09-29",
+          "id": "C-08-T008",
+          "type": "cash_in"
+        },
+        {
+          "amount": 174.37,
+          "currency": "EUR",
+          "date": "2026-10-01",
+          "id": "C-08-T009",
+          "type": "card_payment"
+        },
+        {
+          "amount": 162.76,
+          "currency": "EUR",
+          "date": "2026-10-01",
+          "id": "C-08-T010",
+          "type": "card_payment"
+        },
+        {
+          "amount": 850.96,
+          "currency": "EUR",
+          "date": "2026-10-03",
+          "id": "C-08-T011",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 148.17,
+          "currency": "EUR",
+          "date": "2026-10-04",
+          "id": "C-08-T012",
+          "type": "card_payment"
+        },
+        {
+          "amount": 277.86,
+          "currency": "EUR",
+          "date": "2026-10-07",
+          "id": "C-08-T013",
+          "type": "cash_in"
+        },
+        {
+          "amount": 226.01,
+          "currency": "EUR",
+          "date": "2026-10-08",
+          "id": "C-08-T014",
+          "type": "card_payment"
+        },
+        {
+          "amount": 402.22,
+          "currency": "EUR",
+          "date": "2026-10-17",
+          "id": "C-08-T015",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 90.3,
+          "currency": "EUR",
+          "date": "2026-10-18",
+          "id": "C-08-T016",
+          "type": "cash_in"
+        },
+        {
+          "amount": 164.71,
+          "currency": "EUR",
+          "date": "2026-10-19",
+          "id": "C-08-T017",
+          "type": "cash_out"
+        },
+        {
+          "amount": 96.97,
+          "currency": "EUR",
+          "date": "2026-10-20",
+          "id": "C-08-T018",
+          "type": "card_payment"
+        },
+        {
+          "amount": 2395.3,
+          "currency": "EUR",
+          "date": "2026-10-23",
+          "id": "C-08-T019",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 1095.55,
+          "currency": "EUR",
+          "date": "2026-10-26",
+          "id": "C-08-T020",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 2284.28,
+          "currency": "EUR",
+          "date": "2026-10-28",
+          "id": "C-08-T021",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 98.48,
+          "currency": "EUR",
+          "date": "2026-10-29",
+          "id": "C-08-T022",
+          "type": "cash_in"
+        }
+      ]
+    },
+    {
+      "id": "C-09",
+      "transactions": [
+        {
+          "amount": 236.32,
+          "currency": "EUR",
+          "date": "2026-09-04",
+          "id": "C-09-T001",
+          "type": "cash_out"
+        },
+        {
+          "amount": 132.66,
+          "currency": "EUR",
+          "date": "2026-09-05",
+          "id": "C-09-T002",
+          "type": "cash_out"
+        },
+        {
+          "amount": 73.89,
+          "currency": "EUR",
+          "date": "2026-09-11",
+          "id": "C-09-T003",
+          "type": "card_payment"
+        },
+        {
+          "amount": 21.08,
+          "currency": "EUR",
+          "date": "2026-09-14",
+          "id": "C-09-T004",
+          "type": "cash_out"
+        },
+        {
+          "amount": 222.65,
+          "currency": "EUR",
+          "date": "2026-09-15",
+          "id": "C-09-T005",
+          "type": "cash_in"
+        },
+        {
+          "amount": 228.64,
+          "currency": "EUR",
+          "date": "2026-09-15",
+          "id": "C-09-T006",
+          "type": "cash_out"
+        },
+        {
+          "amount": 102.54,
+          "currency": "EUR",
+          "date": "2026-09-22",
+          "id": "C-09-T007",
+          "type": "card_payment"
+        },
+        {
+          "amount": 140.99,
+          "currency": "EUR",
+          "date": "2026-09-24",
+          "id": "C-09-T008",
+          "type": "card_payment"
+        },
+        {
+          "amount": 21.8,
+          "currency": "EUR",
+          "date": "2026-09-30",
+          "id": "C-09-T009",
+          "type": "cash_out"
+        },
+        {
+          "amount": 32.18,
+          "currency": "EUR",
+          "date": "2026-09-30",
+          "id": "C-09-T010",
+          "type": "card_payment"
+        },
+        {
+          "amount": 503.3,
+          "currency": "EUR",
+          "date": "2026-10-04",
+          "id": "C-09-T011",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 1170.85,
+          "currency": "EUR",
+          "date": "2026-10-06",
+          "id": "C-09-T012",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 35.34,
+          "currency": "EUR",
+          "date": "2026-10-08",
+          "id": "C-09-T013",
+          "type": "cash_out"
+        },
+        {
+          "amount": 153.15,
+          "currency": "EUR",
+          "date": "2026-10-11",
+          "id": "C-09-T014",
+          "type": "card_payment"
+        },
+        {
+          "amount": 58.96,
+          "currency": "EUR",
+          "date": "2026-10-17",
+          "id": "C-09-T015",
+          "type": "cash_out"
+        },
+        {
+          "amount": 277.31,
+          "currency": "EUR",
+          "date": "2026-10-19",
+          "id": "C-09-T016",
+          "type": "cash_out"
+        },
+        {
+          "amount": 3790.61,
+          "currency": "EUR",
+          "date": "2026-10-20",
+          "id": "C-09-T017",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 3075.18,
+          "currency": "EUR",
+          "date": "2026-10-20",
+          "id": "C-09-T018",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 9999.99,
+          "currency": "EUR",
+          "date": "2026-10-20",
+          "id": "C-09-T019",
+          "type": "cash_in"
+        },
+        {
+          "amount": 620.56,
+          "currency": "EUR",
+          "date": "2026-10-21",
+          "id": "C-09-T020",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 138.32,
+          "currency": "EUR",
+          "date": "2026-10-22",
+          "id": "C-09-T021",
+          "type": "cash_out"
+        },
+        {
+          "amount": 365.38,
+          "currency": "EUR",
+          "date": "2026-10-23",
+          "id": "C-09-T022",
+          "type": "cash_in"
+        },
+        {
+          "amount": 9600.0,
+          "currency": "EUR",
+          "date": "2026-10-23",
+          "id": "C-09-T023",
+          "type": "cash_in"
+        },
+        {
+          "amount": 223.66,
+          "currency": "EUR",
+          "date": "2026-10-24",
+          "id": "C-09-T024",
+          "type": "card_payment"
+        },
+        {
+          "amount": 227.07,
+          "currency": "EUR",
+          "date": "2026-10-25",
+          "id": "C-09-T025",
+          "type": "card_payment"
+        },
+        {
+          "amount": 299.43,
+          "currency": "EUR",
+          "date": "2026-10-25",
+          "id": "C-09-T026",
+          "type": "cash_out"
+        },
+        {
+          "amount": 2034.93,
+          "currency": "EUR",
+          "date": "2026-10-27",
+          "id": "C-09-T027",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 9480.2,
+          "currency": "EUR",
+          "date": "2026-10-27",
+          "id": "C-09-T028",
+          "type": "cash_in"
+        },
+        {
+          "amount": 297.48,
+          "currency": "EUR",
+          "date": "2026-10-28",
+          "id": "C-09-T029",
+          "type": "cash_out"
+        },
+        {
+          "amount": 3233.3,
+          "currency": "EUR",
+          "date": "2026-10-30",
+          "id": "C-09-T030",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 154.18,
+          "currency": "EUR",
+          "date": "2026-10-30",
+          "id": "C-09-T031",
+          "type": "card_payment"
+        },
+        {
+          "amount": 178.66,
+          "currency": "EUR",
+          "date": "2026-11-01",
+          "id": "C-09-T032",
+          "type": "card_payment"
+        }
+      ]
+    },
+    {
+      "id": "C-10",
+      "transactions": [
+        {
+          "amount": 32.48,
+          "currency": "EUR",
+          "date": "2026-09-07",
+          "id": "C-10-T001",
+          "type": "cash_out"
+        },
+        {
+          "amount": 23.64,
+          "currency": "EUR",
+          "date": "2026-09-15",
+          "id": "C-10-T002",
+          "type": "card_payment"
+        },
+        {
+          "amount": 158.08,
+          "currency": "EUR",
+          "date": "2026-09-20",
+          "id": "C-10-T003",
+          "type": "cash_in"
+        },
+        {
+          "amount": 492.28,
+          "currency": "EUR",
+          "date": "2026-09-29",
+          "id": "C-10-T004",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 689.63,
+          "currency": "EUR",
+          "date": "2026-09-30",
+          "id": "C-10-T005",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 170.37,
+          "currency": "EUR",
+          "date": "2026-10-03",
+          "id": "C-10-T006",
+          "type": "card_payment"
+        },
+        {
+          "amount": 92.0,
+          "currency": "EUR",
+          "date": "2026-10-06",
+          "id": "C-10-T007",
+          "type": "card_payment"
+        },
+        {
+          "amount": 59.95,
+          "currency": "EUR",
+          "date": "2026-10-06",
+          "id": "C-10-T008",
+          "type": "card_payment"
+        },
+        {
+          "amount": 79.26,
+          "currency": "EUR",
+          "date": "2026-10-09",
+          "id": "C-10-T009",
+          "type": "card_payment"
+        },
+        {
+          "amount": 104.8,
+          "currency": "EUR",
+          "date": "2026-10-09",
+          "id": "C-10-T010",
+          "type": "cash_out"
+        },
+        {
+          "amount": 125.37,
+          "currency": "EUR",
+          "date": "2026-10-15",
+          "id": "C-10-T011",
+          "type": "card_payment"
+        },
+        {
+          "amount": 193.12,
+          "currency": "EUR",
+          "date": "2026-10-17",
+          "id": "C-10-T012",
+          "type": "card_payment"
+        },
+        {
+          "amount": 146.63,
+          "currency": "EUR",
+          "date": "2026-10-19",
+          "id": "C-10-T013",
+          "type": "card_payment"
+        },
+        {
+          "amount": 2471.31,
+          "currency": "EUR",
+          "date": "2026-10-20",
+          "id": "C-10-T014",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 2872.06,
+          "currency": "EUR",
+          "date": "2026-10-28",
+          "id": "C-10-T015",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 191.73,
+          "currency": "EUR",
+          "date": "2026-10-30",
+          "id": "C-10-T016",
+          "type": "cash_out"
+        }
+      ]
+    },
+    {
+      "id": "C-11",
+      "transactions": [
+        {
+          "amount": 140.06,
+          "currency": "EUR",
+          "date": "2026-09-03",
+          "id": "C-11-T001",
+          "type": "card_payment"
+        },
+        {
+          "amount": 259.92,
+          "currency": "EUR",
+          "date": "2026-09-13",
+          "id": "C-11-T002",
+          "type": "cash_out"
+        },
+        {
+          "amount": 129.67,
+          "currency": "EUR",
+          "date": "2026-09-16",
+          "id": "C-11-T003",
+          "type": "card_payment"
+        },
+        {
+          "amount": 129.42,
+          "currency": "EUR",
+          "date": "2026-09-25",
+          "id": "C-11-T004",
+          "type": "card_payment"
+        },
+        {
+          "amount": 129.96,
+          "currency": "EUR",
+          "date": "2026-09-27",
+          "id": "C-11-T005",
+          "type": "cash_in"
+        },
+        {
+          "amount": 39.74,
+          "currency": "EUR",
+          "date": "2026-09-28",
+          "id": "C-11-T006",
+          "type": "card_payment"
+        },
+        {
+          "amount": 211.39,
+          "currency": "EUR",
+          "date": "2026-09-29",
+          "id": "C-11-T007",
+          "type": "card_payment"
+        },
+        {
+          "amount": 201.96,
+          "currency": "EUR",
+          "date": "2026-10-02",
+          "id": "C-11-T008",
+          "type": "card_payment"
+        },
+        {
+          "amount": 313.15,
+          "currency": "EUR",
+          "date": "2026-10-03",
+          "id": "C-11-T009",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 775.39,
+          "currency": "EUR",
+          "date": "2026-10-04",
+          "id": "C-11-T010",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 8.71,
+          "currency": "EUR",
+          "date": "2026-10-06",
+          "id": "C-11-T011",
+          "type": "card_payment"
+        },
+        {
+          "amount": 192.74,
+          "currency": "EUR",
+          "date": "2026-10-07",
+          "id": "C-11-T012",
+          "type": "card_payment"
+        },
+        {
+          "amount": 245.19,
+          "currency": "EUR",
+          "date": "2026-10-07",
+          "id": "C-11-T013",
+          "type": "card_payment"
+        },
+        {
+          "amount": 1233.73,
+          "currency": "EUR",
+          "date": "2026-10-12",
+          "id": "C-11-T014",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 218.19,
+          "currency": "EUR",
+          "date": "2026-10-12",
+          "id": "C-11-T015",
+          "type": "cash_out"
+        },
+        {
+          "amount": 10250.0,
+          "currency": "EUR",
+          "date": "2026-10-14",
+          "id": "C-11-T016",
+          "type": "cash_in"
+        },
+        {
+          "amount": 848.8,
+          "currency": "EUR",
+          "date": "2026-10-15",
+          "id": "C-11-T017",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 51.6,
+          "currency": "EUR",
+          "date": "2026-10-17",
+          "id": "C-11-T018",
+          "type": "card_payment"
+        },
+        {
+          "amount": 103.1,
+          "currency": "EUR",
+          "date": "2026-10-17",
+          "id": "C-11-T019",
+          "type": "cash_in"
+        },
+        {
+          "amount": 11400.5,
+          "currency": "EUR",
+          "date": "2026-10-18",
+          "id": "C-11-T020",
+          "type": "cash_in"
+        },
+        {
+          "amount": 143.73,
+          "currency": "EUR",
+          "date": "2026-10-20",
+          "id": "C-11-T021",
+          "type": "card_payment"
+        },
+        {
+          "amount": 1038.68,
+          "currency": "EUR",
+          "date": "2026-10-22",
+          "id": "C-11-T022",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 10875.2,
+          "currency": "EUR",
+          "date": "2026-10-22",
+          "id": "C-11-T023",
+          "type": "cash_in"
+        },
+        {
+          "amount": 1251.57,
+          "currency": "EUR",
+          "date": "2026-10-26",
+          "id": "C-11-T024",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 171.4,
+          "currency": "EUR",
+          "date": "2026-10-27",
+          "id": "C-11-T025",
+          "type": "cash_in"
+        },
+        {
+          "amount": 1298.04,
+          "currency": "EUR",
+          "date": "2026-10-28",
+          "id": "C-11-T026",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 76.27,
+          "currency": "EUR",
+          "date": "2026-10-28",
+          "id": "C-11-T027",
+          "type": "card_payment"
+        },
+        {
+          "amount": 232.13,
+          "currency": "EUR",
+          "date": "2026-10-29",
+          "id": "C-11-T028",
+          "type": "card_payment"
+        },
+        {
+          "amount": 362.05,
+          "currency": "EUR",
+          "date": "2026-10-30",
+          "id": "C-11-T029",
+          "type": "cash_in"
+        },
+        {
+          "amount": 280.8,
+          "currency": "EUR",
+          "date": "2026-10-31",
+          "id": "C-11-T030",
+          "type": "cash_in"
+        },
+        {
+          "amount": 77.07,
+          "currency": "EUR",
+          "date": "2026-11-01",
+          "id": "C-11-T031",
+          "type": "card_payment"
+        },
+        {
+          "amount": 257.25,
+          "currency": "EUR",
+          "date": "2026-11-01",
+          "id": "C-11-T032",
+          "type": "cash_out"
+        }
+      ]
+    },
+    {
+      "id": "C-12",
+      "transactions": [
+        {
+          "amount": 171.06,
+          "currency": "EUR",
+          "date": "2026-09-06",
+          "id": "C-12-T001",
+          "type": "cash_out"
+        },
+        {
+          "amount": 2056.29,
+          "currency": "EUR",
+          "date": "2026-09-10",
+          "id": "C-12-T002",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 52.01,
+          "currency": "EUR",
+          "date": "2026-09-12",
+          "id": "C-12-T003",
+          "type": "card_payment"
+        },
+        {
+          "amount": 145.44,
+          "currency": "EUR",
+          "date": "2026-09-14",
+          "id": "C-12-T004",
+          "type": "card_payment"
+        },
+        {
+          "amount": 153.79,
+          "currency": "EUR",
+          "date": "2026-09-14",
+          "id": "C-12-T005",
+          "type": "card_payment"
+        },
+        {
+          "amount": 12.47,
+          "currency": "EUR",
+          "date": "2026-09-16",
+          "id": "C-12-T006",
+          "type": "card_payment"
+        },
+        {
+          "amount": 496.23,
+          "currency": "EUR",
+          "date": "2026-09-18",
+          "id": "C-12-T007",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 2356.1,
+          "currency": "EUR",
+          "date": "2026-09-18",
+          "id": "C-12-T008",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 3638.5,
+          "currency": "EUR",
+          "date": "2026-09-19",
+          "id": "C-12-T009",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 249.5,
+          "currency": "EUR",
+          "date": "2026-09-20",
+          "id": "C-12-T010",
+          "type": "cash_out"
+        },
+        {
+          "amount": 863.51,
+          "currency": "EUR",
+          "date": "2026-09-24",
+          "id": "C-12-T011",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 1021.75,
+          "currency": "EUR",
+          "date": "2026-09-27",
+          "id": "C-12-T012",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 175.44,
+          "currency": "EUR",
+          "date": "2026-09-30",
+          "id": "C-12-T013",
+          "type": "cash_out"
+        },
+        {
+          "amount": 111.2,
+          "currency": "EUR",
+          "date": "2026-10-01",
+          "id": "C-12-T014",
+          "type": "card_payment"
+        },
+        {
+          "amount": 162.64,
+          "currency": "EUR",
+          "date": "2026-10-03",
+          "id": "C-12-T015",
+          "type": "card_payment"
+        },
+        {
+          "amount": 157.94,
+          "currency": "EUR",
+          "date": "2026-10-04",
+          "id": "C-12-T016",
+          "type": "card_payment"
+        },
+        {
+          "amount": 9000.0,
+          "currency": "EUR",
+          "date": "2026-10-04",
+          "id": "C-12-T017",
+          "type": "cash_in"
+        },
+        {
+          "amount": 2181.96,
+          "currency": "EUR",
+          "date": "2026-10-05",
+          "id": "C-12-T018",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 51.51,
+          "currency": "EUR",
+          "date": "2026-10-05",
+          "id": "C-12-T019",
+          "type": "cash_out"
+        },
+        {
+          "amount": 230.23,
+          "currency": "EUR",
+          "date": "2026-10-06",
+          "id": "C-12-T020",
+          "type": "cash_in"
+        },
+        {
+          "amount": 109.67,
+          "currency": "EUR",
+          "date": "2026-10-08",
+          "id": "C-12-T021",
+          "type": "card_payment"
+        },
+        {
+          "amount": 9340.8,
+          "currency": "EUR",
+          "date": "2026-10-08",
+          "id": "C-12-T022",
+          "type": "cash_in"
+        },
+        {
+          "amount": 7.66,
+          "currency": "EUR",
+          "date": "2026-10-09",
+          "id": "C-12-T023",
+          "type": "card_payment"
+        },
+        {
+          "amount": 727.61,
+          "currency": "EUR",
+          "date": "2026-10-09",
+          "id": "C-12-T024",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 62.57,
+          "currency": "EUR",
+          "date": "2026-10-09",
+          "id": "C-12-T025",
+          "type": "card_payment"
+        },
+        {
+          "amount": 134.64,
+          "currency": "EUR",
+          "date": "2026-10-10",
+          "id": "C-12-T026",
+          "type": "card_payment"
+        },
+        {
+          "amount": 9715.45,
+          "currency": "EUR",
+          "date": "2026-10-12",
+          "id": "C-12-T027",
+          "type": "cash_in"
+        },
+        {
+          "amount": 127.97,
+          "currency": "EUR",
+          "date": "2026-10-13",
+          "id": "C-12-T028",
+          "type": "cash_out"
+        },
+        {
+          "amount": 9250.0,
+          "currency": "EUR",
+          "date": "2026-10-16",
+          "id": "C-12-T029",
+          "type": "cash_in"
+        },
+        {
+          "amount": 88.22,
+          "currency": "EUR",
+          "date": "2026-10-19",
+          "id": "C-12-T030",
+          "type": "card_payment"
+        },
+        {
+          "amount": 205.61,
+          "currency": "EUR",
+          "date": "2026-10-28",
+          "id": "C-12-T031",
+          "type": "card_payment"
+        },
+        {
+          "amount": 161.05,
+          "currency": "EUR",
+          "date": "2026-10-29",
+          "id": "C-12-T032",
+          "type": "card_payment"
+        },
+        {
+          "amount": 211.39,
+          "currency": "EUR",
+          "date": "2026-10-31",
+          "id": "C-12-T033",
+          "type": "card_payment"
+        },
+        {
+          "amount": 29.16,
+          "currency": "EUR",
+          "date": "2026-10-31",
+          "id": "C-12-T034",
+          "type": "cash_out"
+        }
+      ]
+    },
+    {
+      "id": "C-13",
+      "transactions": [
+        {
+          "amount": 207.8,
+          "currency": "EUR",
+          "date": "2026-09-06",
+          "id": "C-13-T001",
+          "type": "cash_out"
+        },
+        {
+          "amount": 298.03,
+          "currency": "EUR",
+          "date": "2026-09-09",
+          "id": "C-13-T002",
+          "type": "cash_out"
+        },
+        {
+          "amount": 227.84,
+          "currency": "EUR",
+          "date": "2026-09-11",
+          "id": "C-13-T003",
+          "type": "card_payment"
+        },
+        {
+          "amount": 218.46,
+          "currency": "EUR",
+          "date": "2026-09-11",
+          "id": "C-13-T004",
+          "type": "card_payment"
+        },
+        {
+          "amount": 1439.19,
+          "currency": "EUR",
+          "date": "2026-09-12",
+          "id": "C-13-T005",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 1343.08,
+          "currency": "EUR",
+          "date": "2026-09-21",
+          "id": "C-13-T006",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 150.7,
+          "currency": "EUR",
+          "date": "2026-09-22",
+          "id": "C-13-T007",
+          "type": "card_payment"
+        },
+        {
+          "amount": 210.23,
+          "currency": "EUR",
+          "date": "2026-09-24",
+          "id": "C-13-T008",
+          "type": "card_payment"
+        },
+        {
+          "amount": 117.57,
+          "currency": "EUR",
+          "date": "2026-09-24",
+          "id": "C-13-T009",
+          "type": "card_payment"
+        },
+        {
+          "amount": 189.98,
+          "currency": "EUR",
+          "date": "2026-09-26",
+          "id": "C-13-T010",
+          "type": "card_payment"
+        },
+        {
+          "amount": 222.87,
+          "currency": "EUR",
+          "date": "2026-09-26",
+          "id": "C-13-T011",
+          "type": "card_payment"
+        },
+        {
+          "amount": 213.46,
+          "currency": "EUR",
+          "date": "2026-09-27",
+          "id": "C-13-T012",
+          "type": "cash_out"
+        },
+        {
+          "amount": 456.26,
+          "currency": "EUR",
+          "date": "2026-09-28",
+          "id": "C-13-T013",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 93.49,
+          "currency": "EUR",
+          "date": "2026-10-04",
+          "id": "C-13-T014",
+          "type": "cash_out"
+        },
+        {
+          "amount": 1484.59,
+          "currency": "EUR",
+          "date": "2026-10-04",
+          "id": "C-13-T015",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 48.96,
+          "currency": "EUR",
+          "date": "2026-10-10",
+          "id": "C-13-T016",
+          "type": "card_payment"
+        },
+        {
+          "amount": 62.68,
+          "currency": "EUR",
+          "date": "2026-10-17",
+          "id": "C-13-T017",
+          "type": "card_payment"
+        },
+        {
+          "amount": 72.0,
+          "currency": "EUR",
+          "date": "2026-10-18",
+          "id": "C-13-T018",
+          "type": "cash_out"
+        },
+        {
+          "amount": 119.61,
+          "currency": "EUR",
+          "date": "2026-10-18",
+          "id": "C-13-T019",
+          "type": "cash_out"
+        },
+        {
+          "amount": 832.08,
+          "currency": "EUR",
+          "date": "2026-10-21",
+          "id": "C-13-T020",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 216.43,
+          "currency": "EUR",
+          "date": "2026-10-24",
+          "id": "C-13-T021",
+          "type": "cash_out"
+        },
+        {
+          "amount": 81.87,
+          "currency": "EUR",
+          "date": "2026-10-25",
+          "id": "C-13-T022",
+          "type": "card_payment"
+        },
+        {
+          "amount": 228.51,
+          "currency": "EUR",
+          "date": "2026-10-31",
+          "id": "C-13-T023",
+          "type": "cash_out"
+        }
+      ]
+    },
+    {
+      "id": "C-14",
+      "transactions": [
+        {
+          "amount": 133.03,
+          "currency": "EUR",
+          "date": "2026-09-03",
+          "id": "C-14-T001",
+          "type": "cash_out"
+        },
+        {
+          "amount": 153.85,
+          "currency": "EUR",
+          "date": "2026-09-07",
+          "id": "C-14-T002",
+          "type": "card_payment"
+        },
+        {
+          "amount": 72.14,
+          "currency": "EUR",
+          "date": "2026-09-08",
+          "id": "C-14-T003",
+          "type": "card_payment"
+        },
+        {
+          "amount": 212.3,
+          "currency": "EUR",
+          "date": "2026-09-22",
+          "id": "C-14-T004",
+          "type": "cash_in"
+        },
+        {
+          "amount": 1363.39,
+          "currency": "EUR",
+          "date": "2026-09-25",
+          "id": "C-14-T005",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 479.64,
+          "currency": "EUR",
+          "date": "2026-09-27",
+          "id": "C-14-T006",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 1206.25,
+          "currency": "EUR",
+          "date": "2026-09-29",
+          "id": "C-14-T007",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 229.16,
+          "currency": "EUR",
+          "date": "2026-10-01",
+          "id": "C-14-T008",
+          "type": "cash_out"
+        },
+        {
+          "amount": 22.79,
+          "currency": "EUR",
+          "date": "2026-10-04",
+          "id": "C-14-T009",
+          "type": "card_payment"
+        },
+        {
+          "amount": 2387.68,
+          "currency": "EUR",
+          "date": "2026-10-04",
+          "id": "C-14-T010",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 172.64,
+          "currency": "EUR",
+          "date": "2026-10-07",
+          "id": "C-14-T011",
+          "type": "card_payment"
+        },
+        {
+          "amount": 225.86,
+          "currency": "EUR",
+          "date": "2026-10-10",
+          "id": "C-14-T012",
+          "type": "card_payment"
+        },
+        {
+          "amount": 447.63,
+          "currency": "EUR",
+          "date": "2026-10-11",
+          "id": "C-14-T013",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 881.69,
+          "currency": "EUR",
+          "date": "2026-10-14",
+          "id": "C-14-T014",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 95.91,
+          "currency": "EUR",
+          "date": "2026-10-16",
+          "id": "C-14-T015",
+          "type": "cash_out"
+        },
+        {
+          "amount": 227.69,
+          "currency": "EUR",
+          "date": "2026-10-16",
+          "id": "C-14-T016",
+          "type": "card_payment"
+        },
+        {
+          "amount": 1060.48,
+          "currency": "EUR",
+          "date": "2026-10-21",
+          "id": "C-14-T017",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 630.4,
+          "currency": "EUR",
+          "date": "2026-11-01",
+          "id": "C-14-T018",
+          "type": "transfer_out"
+        }
+      ]
+    },
+    {
+      "id": "C-15",
+      "transactions": [
+        {
+          "amount": 89.36,
+          "currency": "EUR",
+          "date": "2026-09-03",
+          "id": "C-15-T001",
+          "type": "card_payment"
+        },
+        {
+          "amount": 210.78,
+          "currency": "EUR",
+          "date": "2026-09-08",
+          "id": "C-15-T002",
+          "type": "cash_out"
+        },
+        {
+          "amount": 264.87,
+          "currency": "EUR",
+          "date": "2026-09-11",
+          "id": "C-15-T003",
+          "type": "cash_out"
+        },
+        {
+          "amount": 79.88,
+          "currency": "EUR",
+          "date": "2026-09-16",
+          "id": "C-15-T004",
+          "type": "card_payment"
+        },
+        {
+          "amount": 213.34,
+          "currency": "EUR",
+          "date": "2026-09-16",
+          "id": "C-15-T005",
+          "type": "cash_out"
+        },
+        {
+          "amount": 23.03,
+          "currency": "EUR",
+          "date": "2026-09-16",
+          "id": "C-15-T006",
+          "type": "card_payment"
+        },
+        {
+          "amount": 135.81,
+          "currency": "EUR",
+          "date": "2026-09-23",
+          "id": "C-15-T007",
+          "type": "card_payment"
+        },
+        {
+          "amount": 2719.93,
+          "currency": "EUR",
+          "date": "2026-09-26",
+          "id": "C-15-T008",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 85.06,
+          "currency": "EUR",
+          "date": "2026-09-28",
+          "id": "C-15-T009",
+          "type": "cash_out"
+        },
+        {
+          "amount": 2462.77,
+          "currency": "EUR",
+          "date": "2026-10-03",
+          "id": "C-15-T010",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 157.09,
+          "currency": "EUR",
+          "date": "2026-10-03",
+          "id": "C-15-T011",
+          "type": "cash_out"
+        },
+        {
+          "amount": 175.04,
+          "currency": "EUR",
+          "date": "2026-10-04",
+          "id": "C-15-T012",
+          "type": "card_payment"
+        },
+        {
+          "amount": 175.4,
+          "currency": "EUR",
+          "date": "2026-10-07",
+          "id": "C-15-T013",
+          "type": "cash_out"
+        },
+        {
+          "amount": 9600.0,
+          "currency": "EUR",
+          "date": "2026-10-10",
+          "id": "C-15-T014",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 9450.75,
+          "currency": "EUR",
+          "date": "2026-10-13",
+          "id": "C-15-T015",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 178.51,
+          "currency": "EUR",
+          "date": "2026-10-15",
+          "id": "C-15-T016",
+          "type": "card_payment"
+        },
+        {
+          "amount": 9780.3,
+          "currency": "EUR",
+          "date": "2026-10-17",
+          "id": "C-15-T017",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 185.32,
+          "currency": "EUR",
+          "date": "2026-10-22",
+          "id": "C-15-T018",
+          "type": "card_payment"
+        },
+        {
+          "amount": 134.85,
+          "currency": "EUR",
+          "date": "2026-10-23",
+          "id": "C-15-T019",
+          "type": "card_payment"
+        },
+        {
+          "amount": 740.75,
+          "currency": "EUR",
+          "date": "2026-10-25",
+          "id": "C-15-T020",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 47.97,
+          "currency": "EUR",
+          "date": "2026-10-25",
+          "id": "C-15-T021",
+          "type": "cash_out"
+        },
+        {
+          "amount": 216.58,
+          "currency": "EUR",
+          "date": "2026-10-28",
+          "id": "C-15-T022",
+          "type": "card_payment"
+        },
+        {
+          "amount": 86.91,
+          "currency": "EUR",
+          "date": "2026-10-29",
+          "id": "C-15-T023",
+          "type": "cash_out"
+        },
+        {
+          "amount": 236.53,
+          "currency": "EUR",
+          "date": "2026-10-31",
+          "id": "C-15-T024",
+          "type": "card_payment"
+        }
+      ]
+    },
+    {
+      "id": "C-16",
+      "transactions": [
+        {
+          "amount": 315.68,
+          "currency": "EUR",
+          "date": "2026-09-09",
+          "id": "C-16-T001",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 23.92,
+          "currency": "EUR",
+          "date": "2026-09-09",
+          "id": "C-16-T002",
+          "type": "cash_out"
+        },
+        {
+          "amount": 223.92,
+          "currency": "EUR",
+          "date": "2026-09-11",
+          "id": "C-16-T003",
+          "type": "card_payment"
+        },
+        {
+          "amount": 25.48,
+          "currency": "EUR",
+          "date": "2026-09-12",
+          "id": "C-16-T004",
+          "type": "card_payment"
+        },
+        {
+          "amount": 105.33,
+          "currency": "EUR",
+          "date": "2026-09-20",
+          "id": "C-16-T005",
+          "type": "card_payment"
+        },
+        {
+          "amount": 872.97,
+          "currency": "EUR",
+          "date": "2026-09-20",
+          "id": "C-16-T006",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 85.17,
+          "currency": "EUR",
+          "date": "2026-09-21",
+          "id": "C-16-T007",
+          "type": "cash_in"
+        },
+        {
+          "amount": 239.19,
+          "currency": "EUR",
+          "date": "2026-09-21",
+          "id": "C-16-T008",
+          "type": "cash_out"
+        },
+        {
+          "amount": 1442.02,
+          "currency": "EUR",
+          "date": "2026-09-24",
+          "id": "C-16-T009",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 198.36,
+          "currency": "EUR",
+          "date": "2026-09-24",
+          "id": "C-16-T010",
+          "type": "card_payment"
+        },
+        {
+          "amount": 96.4,
+          "currency": "EUR",
+          "date": "2026-10-01",
+          "id": "C-16-T011",
+          "type": "card_payment"
+        },
+        {
+          "amount": 45.24,
+          "currency": "EUR",
+          "date": "2026-10-02",
+          "id": "C-16-T012",
+          "type": "card_payment"
+        },
+        {
+          "amount": 1057.15,
+          "currency": "EUR",
+          "date": "2026-10-03",
+          "id": "C-16-T013",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 79.54,
+          "currency": "EUR",
+          "date": "2026-10-03",
+          "id": "C-16-T014",
+          "type": "card_payment"
+        },
+        {
+          "amount": 199.96,
+          "currency": "EUR",
+          "date": "2026-10-03",
+          "id": "C-16-T015",
+          "type": "card_payment"
+        },
+        {
+          "amount": 3318.73,
+          "currency": "EUR",
+          "date": "2026-10-07",
+          "id": "C-16-T016",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 239.14,
+          "currency": "EUR",
+          "date": "2026-10-09",
+          "id": "C-16-T017",
+          "type": "cash_out"
+        },
+        {
+          "amount": 198.02,
+          "currency": "EUR",
+          "date": "2026-10-10",
+          "id": "C-16-T018",
+          "type": "card_payment"
+        },
+        {
+          "amount": 79.0,
+          "currency": "EUR",
+          "date": "2026-10-11",
+          "id": "C-16-T019",
+          "type": "card_payment"
+        },
+        {
+          "amount": 158.55,
+          "currency": "EUR",
+          "date": "2026-10-14",
+          "id": "C-16-T020",
+          "type": "card_payment"
+        },
+        {
+          "amount": 74.81,
+          "currency": "EUR",
+          "date": "2026-10-18",
+          "id": "C-16-T021",
+          "type": "card_payment"
+        },
+        {
+          "amount": 585.43,
+          "currency": "EUR",
+          "date": "2026-10-18",
+          "id": "C-16-T022",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 40.27,
+          "currency": "EUR",
+          "date": "2026-10-18",
+          "id": "C-16-T023",
+          "type": "card_payment"
+        },
+        {
+          "amount": 131.6,
+          "currency": "EUR",
+          "date": "2026-10-21",
+          "id": "C-16-T024",
+          "type": "card_payment"
+        },
+        {
+          "amount": 102.05,
+          "currency": "EUR",
+          "date": "2026-10-30",
+          "id": "C-16-T025",
+          "type": "cash_out"
+        },
+        {
+          "amount": 271.09,
+          "currency": "EUR",
+          "date": "2026-10-30",
+          "id": "C-16-T026",
+          "type": "cash_out"
+        }
+      ]
+    },
+    {
+      "id": "C-17",
+      "transactions": [
+        {
+          "amount": 194.72,
+          "currency": "EUR",
+          "date": "2026-09-07",
+          "id": "C-17-T001",
+          "type": "card_payment"
+        },
+        {
+          "amount": 203.99,
+          "currency": "EUR",
+          "date": "2026-09-10",
+          "id": "C-17-T002",
+          "type": "card_payment"
+        },
+        {
+          "amount": 17.66,
+          "currency": "EUR",
+          "date": "2026-09-14",
+          "id": "C-17-T003",
+          "type": "card_payment"
+        },
+        {
+          "amount": 1121.32,
+          "currency": "EUR",
+          "date": "2026-09-16",
+          "id": "C-17-T004",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 3764.91,
+          "currency": "EUR",
+          "date": "2026-09-22",
+          "id": "C-17-T005",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 71.76,
+          "currency": "EUR",
+          "date": "2026-09-22",
+          "id": "C-17-T006",
+          "type": "card_payment"
+        },
+        {
+          "amount": 152.75,
+          "currency": "EUR",
+          "date": "2026-09-24",
+          "id": "C-17-T007",
+          "type": "cash_out"
+        },
+        {
+          "amount": 28.06,
+          "currency": "EUR",
+          "date": "2026-09-26",
+          "id": "C-17-T008",
+          "type": "card_payment"
+        },
+        {
+          "amount": 177.86,
+          "currency": "EUR",
+          "date": "2026-09-27",
+          "id": "C-17-T009",
+          "type": "card_payment"
+        },
+        {
+          "amount": 152.95,
+          "currency": "EUR",
+          "date": "2026-09-27",
+          "id": "C-17-T010",
+          "type": "card_payment"
+        },
+        {
+          "amount": 177.76,
+          "currency": "EUR",
+          "date": "2026-09-28",
+          "id": "C-17-T011",
+          "type": "card_payment"
+        },
+        {
+          "amount": 105.37,
+          "currency": "EUR",
+          "date": "2026-09-30",
+          "id": "C-17-T012",
+          "type": "card_payment"
+        },
+        {
+          "amount": 360.35,
+          "currency": "EUR",
+          "date": "2026-10-02",
+          "id": "C-17-T013",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 2672.76,
+          "currency": "EUR",
+          "date": "2026-10-05",
+          "id": "C-17-T014",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 204.72,
+          "currency": "EUR",
+          "date": "2026-10-06",
+          "id": "C-17-T015",
+          "type": "card_payment"
+        },
+        {
+          "amount": 167.54,
+          "currency": "EUR",
+          "date": "2026-10-09",
+          "id": "C-17-T016",
+          "type": "cash_out"
+        },
+        {
+          "amount": 358.62,
+          "currency": "EUR",
+          "date": "2026-10-11",
+          "id": "C-17-T017",
+          "type": "cash_in"
+        },
+        {
+          "amount": 127.89,
+          "currency": "EUR",
+          "date": "2026-10-12",
+          "id": "C-17-T018",
+          "type": "card_payment"
+        },
+        {
+          "amount": 1399.84,
+          "currency": "EUR",
+          "date": "2026-10-12",
+          "id": "C-17-T019",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 482.22,
+          "currency": "EUR",
+          "date": "2026-10-14",
+          "id": "C-17-T020",
+          "type": "cash_in"
+        },
+        {
+          "amount": 20.74,
+          "currency": "EUR",
+          "date": "2026-10-15",
+          "id": "C-17-T021",
+          "type": "card_payment"
+        },
+        {
+          "amount": 3803.44,
+          "currency": "EUR",
+          "date": "2026-10-16",
+          "id": "C-17-T022",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 33.69,
+          "currency": "EUR",
+          "date": "2026-10-19",
+          "id": "C-17-T023",
+          "type": "card_payment"
+        },
+        {
+          "amount": 198.95,
+          "currency": "EUR",
+          "date": "2026-10-20",
+          "id": "C-17-T024",
+          "type": "card_payment"
+        },
+        {
+          "amount": 249.62,
+          "currency": "EUR",
+          "date": "2026-10-29",
+          "id": "C-17-T025",
+          "type": "card_payment"
+        },
+        {
+          "amount": 432.19,
+          "currency": "EUR",
+          "date": "2026-10-31",
+          "id": "C-17-T026",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 247.68,
+          "currency": "EUR",
+          "date": "2026-10-31",
+          "id": "C-17-T027",
+          "type": "card_payment"
+        },
+        {
+          "amount": 2545.16,
+          "currency": "EUR",
+          "date": "2026-11-01",
+          "id": "C-17-T028",
+          "type": "transfer_in"
+        }
+      ]
+    },
+    {
+      "id": "C-18",
+      "transactions": [
+        {
+          "amount": 121.96,
+          "currency": "EUR",
+          "date": "2026-09-03",
+          "id": "C-18-T001",
+          "type": "card_payment"
+        },
+        {
+          "amount": 77.39,
+          "currency": "EUR",
+          "date": "2026-09-06",
+          "id": "C-18-T002",
+          "type": "card_payment"
+        },
+        {
+          "amount": 1347.9,
+          "currency": "EUR",
+          "date": "2026-09-09",
+          "id": "C-18-T003",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 932.08,
+          "currency": "EUR",
+          "date": "2026-09-10",
+          "id": "C-18-T004",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 439.68,
+          "currency": "EUR",
+          "date": "2026-09-11",
+          "id": "C-18-T005",
+          "type": "cash_in"
+        },
+        {
+          "amount": 129.4,
+          "currency": "EUR",
+          "date": "2026-09-11",
+          "id": "C-18-T006",
+          "type": "card_payment"
+        },
+        {
+          "amount": 2992.07,
+          "currency": "EUR",
+          "date": "2026-09-12",
+          "id": "C-18-T007",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 132.92,
+          "currency": "EUR",
+          "date": "2026-09-14",
+          "id": "C-18-T008",
+          "type": "card_payment"
+        },
+        {
+          "amount": 63.16,
+          "currency": "EUR",
+          "date": "2026-09-15",
+          "id": "C-18-T009",
+          "type": "card_payment"
+        },
+        {
+          "amount": 67.18,
+          "currency": "EUR",
+          "date": "2026-09-18",
+          "id": "C-18-T010",
+          "type": "card_payment"
+        },
+        {
+          "amount": 178.64,
+          "currency": "EUR",
+          "date": "2026-09-27",
+          "id": "C-18-T011",
+          "type": "card_payment"
+        },
+        {
+          "amount": 124.93,
+          "currency": "EUR",
+          "date": "2026-10-01",
+          "id": "C-18-T012",
+          "type": "card_payment"
+        },
+        {
+          "amount": 232.67,
+          "currency": "EUR",
+          "date": "2026-10-10",
+          "id": "C-18-T013",
+          "type": "cash_in"
+        },
+        {
+          "amount": 180.49,
+          "currency": "EUR",
+          "date": "2026-10-16",
+          "id": "C-18-T014",
+          "type": "card_payment"
+        },
+        {
+          "amount": 76.35,
+          "currency": "EUR",
+          "date": "2026-10-16",
+          "id": "C-18-T015",
+          "type": "cash_out"
+        },
+        {
+          "amount": 114.96,
+          "currency": "EUR",
+          "date": "2026-10-17",
+          "id": "C-18-T016",
+          "type": "card_payment"
+        },
+        {
+          "amount": 244.04,
+          "currency": "EUR",
+          "date": "2026-10-18",
+          "id": "C-18-T017",
+          "type": "card_payment"
+        },
+        {
+          "amount": 492.31,
+          "currency": "EUR",
+          "date": "2026-10-19",
+          "id": "C-18-T018",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 1267.96,
+          "currency": "EUR",
+          "date": "2026-10-24",
+          "id": "C-18-T019",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 9820.0,
+          "currency": "EUR",
+          "date": "2026-10-24",
+          "id": "C-18-T020",
+          "type": "cash_in"
+        },
+        {
+          "amount": 122.68,
+          "currency": "EUR",
+          "date": "2026-10-26",
+          "id": "C-18-T021",
+          "type": "card_payment"
+        },
+        {
+          "amount": 9410.65,
+          "currency": "EUR",
+          "date": "2026-10-28",
+          "id": "C-18-T022",
+          "type": "cash_in"
+        },
+        {
+          "amount": 9690.3,
+          "currency": "EUR",
+          "date": "2026-11-01",
+          "id": "C-18-T023",
+          "type": "cash_in"
+        }
+      ]
+    },
+    {
+      "id": "C-19",
+      "transactions": [
+        {
+          "amount": 236.52,
+          "currency": "EUR",
+          "date": "2026-09-05",
+          "id": "C-19-T001",
+          "type": "cash_out"
+        },
+        {
+          "amount": 183.36,
+          "currency": "EUR",
+          "date": "2026-09-14",
+          "id": "C-19-T002",
+          "type": "card_payment"
+        },
+        {
+          "amount": 2777.12,
+          "currency": "EUR",
+          "date": "2026-09-16",
+          "id": "C-19-T003",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 125.86,
+          "currency": "EUR",
+          "date": "2026-09-27",
+          "id": "C-19-T004",
+          "type": "card_payment"
+        },
+        {
+          "amount": 90.06,
+          "currency": "EUR",
+          "date": "2026-09-29",
+          "id": "C-19-T005",
+          "type": "card_payment"
+        },
+        {
+          "amount": 284.21,
+          "currency": "EUR",
+          "date": "2026-09-30",
+          "id": "C-19-T006",
+          "type": "cash_in"
+        },
+        {
+          "amount": 143.28,
+          "currency": "EUR",
+          "date": "2026-10-13",
+          "id": "C-19-T007",
+          "type": "cash_out"
+        },
+        {
+          "amount": 105.91,
+          "currency": "EUR",
+          "date": "2026-10-15",
+          "id": "C-19-T008",
+          "type": "card_payment"
+        },
+        {
+          "amount": 41.32,
+          "currency": "EUR",
+          "date": "2026-10-16",
+          "id": "C-19-T009",
+          "type": "card_payment"
+        },
+        {
+          "amount": 9700.0,
+          "currency": "EUR",
+          "date": "2026-10-17",
+          "id": "C-19-T010",
+          "type": "cash_in"
+        },
+        {
+          "amount": 479.26,
+          "currency": "EUR",
+          "date": "2026-10-18",
+          "id": "C-19-T011",
+          "type": "cash_in"
+        },
+        {
+          "amount": 144.46,
+          "currency": "EUR",
+          "date": "2026-10-20",
+          "id": "C-19-T012",
+          "type": "card_payment"
+        },
+        {
+          "amount": 9850.5,
+          "currency": "EUR",
+          "date": "2026-10-21",
+          "id": "C-19-T013",
+          "type": "cash_in"
+        },
+        {
+          "amount": 3004.6,
+          "currency": "EUR",
+          "date": "2026-10-22",
+          "id": "C-19-T014",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 225.63,
+          "currency": "EUR",
+          "date": "2026-10-24",
+          "id": "C-19-T015",
+          "type": "cash_in"
+        },
+        {
+          "amount": 277.71,
+          "currency": "EUR",
+          "date": "2026-10-25",
+          "id": "C-19-T016",
+          "type": "cash_out"
+        },
+        {
+          "amount": 309.47,
+          "currency": "EUR",
+          "date": "2026-10-26",
+          "id": "C-19-T017",
+          "type": "cash_in"
+        },
+        {
+          "amount": 29.13,
+          "currency": "EUR",
+          "date": "2026-10-31",
+          "id": "C-19-T018",
+          "type": "card_payment"
+        }
+      ]
+    },
+    {
+      "id": "C-20",
+      "transactions": [
+        {
+          "amount": 160.75,
+          "currency": "EUR",
+          "date": "2026-09-05",
+          "id": "C-20-T001",
+          "type": "card_payment"
+        },
+        {
+          "amount": 85.22,
+          "currency": "EUR",
+          "date": "2026-09-05",
+          "id": "C-20-T002",
+          "type": "card_payment"
+        },
+        {
+          "amount": 232.56,
+          "currency": "EUR",
+          "date": "2026-09-07",
+          "id": "C-20-T003",
+          "type": "card_payment"
+        },
+        {
+          "amount": 158.78,
+          "currency": "EUR",
+          "date": "2026-09-11",
+          "id": "C-20-T004",
+          "type": "card_payment"
+        },
+        {
+          "amount": 2112.02,
+          "currency": "EUR",
+          "date": "2026-09-11",
+          "id": "C-20-T005",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 67.09,
+          "currency": "EUR",
+          "date": "2026-09-14",
+          "id": "C-20-T006",
+          "type": "card_payment"
+        },
+        {
+          "amount": 703.03,
+          "currency": "EUR",
+          "date": "2026-09-16",
+          "id": "C-20-T007",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 42.49,
+          "currency": "EUR",
+          "date": "2026-09-22",
+          "id": "C-20-T008",
+          "type": "card_payment"
+        },
+        {
+          "amount": 83.19,
+          "currency": "EUR",
+          "date": "2026-09-25",
+          "id": "C-20-T009",
+          "type": "card_payment"
+        },
+        {
+          "amount": 1117.58,
+          "currency": "EUR",
+          "date": "2026-10-11",
+          "id": "C-20-T010",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 56.12,
+          "currency": "EUR",
+          "date": "2026-10-12",
+          "id": "C-20-T011",
+          "type": "card_payment"
+        },
+        {
+          "amount": 1386.83,
+          "currency": "EUR",
+          "date": "2026-10-15",
+          "id": "C-20-T012",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 1330.94,
+          "currency": "EUR",
+          "date": "2026-10-18",
+          "id": "C-20-T013",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 133.38,
+          "currency": "EUR",
+          "date": "2026-10-19",
+          "id": "C-20-T014",
+          "type": "cash_out"
+        },
+        {
+          "amount": 174.11,
+          "currency": "EUR",
+          "date": "2026-10-22",
+          "id": "C-20-T015",
+          "type": "card_payment"
+        },
+        {
+          "amount": 209.04,
+          "currency": "EUR",
+          "date": "2026-10-22",
+          "id": "C-20-T016",
+          "type": "card_payment"
+        },
+        {
+          "amount": 660.9,
+          "currency": "EUR",
+          "date": "2026-10-24",
+          "id": "C-20-T017",
+          "type": "transfer_out"
+        },
+        {
+          "amount": 2070.19,
+          "currency": "EUR",
+          "date": "2026-10-26",
+          "id": "C-20-T018",
+          "type": "transfer_in"
+        },
+        {
+          "amount": 105.82,
+          "currency": "EUR",
+          "date": "2026-10-28",
+          "id": "C-20-T019",
+          "type": "card_payment"
+        }
+      ]
+    }
+  ],
+  "sanctions": [
+    {
+      "aliases": [
+        "Aldona Kureshi"
+      ],
+      "id": "SAN-001",
+      "linked_to": [
+        "SAN-002"
+      ],
+      "name": "Aldona Qureshi",
+      "type": "individual"
+    },
+    {
+      "aliases": [
+        "Mossfjord Shipping",
+        "Mossfjord Maritime"
+      ],
+      "id": "SAN-002",
+      "linked_to": [
+        "SAN-001"
+      ],
+      "name": "Mossfjord Shipping LTD",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "Mirela Soderqvist",
+        "Mirela Soederqvist"
+      ],
+      "id": "SAN-003",
+      "linked_to": [
+        "SAN-004"
+      ],
+      "name": "Mirela Söderqvist",
+      "type": "individual"
+    },
+    {
+      "aliases": [
+        "Veldhollow Marine",
+        "Veldhollow Maritime"
+      ],
+      "id": "SAN-004",
+      "linked_to": [
+        "SAN-003"
+      ],
+      "name": "Veldhollow Marine GmbH",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "Tenzin Valimaa",
+        "Tenzin Vaelimaa"
+      ],
+      "id": "SAN-005",
+      "linked_to": [
+        "SAN-006"
+      ],
+      "name": "Tenzin Välimaa",
+      "type": "individual"
+    },
+    {
+      "aliases": [
+        "Cindervale Materials",
+        "Cindervale Industrial"
+      ],
+      "id": "SAN-006",
+      "linked_to": [
+        "SAN-005"
+      ],
+      "name": "Cindervale Materials AG",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "Ivo Nacamberi"
+      ],
+      "id": "SAN-007",
+      "linked_to": [
+        "SAN-008"
+      ],
+      "name": "Ivo Nakamberi",
+      "type": "individual"
+    },
+    {
+      "aliases": [
+        "Westfen Logistics",
+        "Westfen Freight"
+      ],
+      "id": "SAN-008",
+      "linked_to": [
+        "SAN-007"
+      ],
+      "name": "Westfen Logistics SA",
+      "type": "entity"
+    },
+    {
+      "aliases": [
+        "Zoran El-Mari",
+        "Zoran El Maeri"
+      ],
+      "id": "SAN-009",
+      "linked_to": [
+        "SAN-010"
+      ],
+      "name": "Zorán El-Märi",
+      "type": "individual"
+    },
+    {
+      "aliases": [
+        "Brackenfjord Analytics",
+        "Brackenfjord Data"
+      ],
+      "id": "SAN-010",
+      "linked_to": [
+        "SAN-009"
+      ],
+      "name": "Brackenfjord Analytics LLC",
+      "type": "entity"
+    },
+    {
+      "aliases": [],
+      "id": "SAN-011",
+      "linked_to": [
+        "SAN-012"
+      ],
+      "name": "Esmé Kowalenga",
+      "type": "individual"
+    },
+    {
+      "aliases": [
+        "Sablebrook Transit",
+        "Sablebrook Transport"
+      ],
+      "id": "SAN-012",
+      "linked_to": [
+        "SAN-011"
+      ],
+      "name": "Sablebrook Transit LTD",
+      "type": "entity"
+    }
+  ]
+}
