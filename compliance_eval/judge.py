@@ -2,17 +2,17 @@ import hashlib
 import json
 from pathlib import Path
 
-HERE = Path(__file__).parent                       # <- folder of this file
-RUBRIC_PATH = HERE / "judge_rubric.md"             # <- rubric lives next to judge.py
-CACHE_DIR = HERE / "judge_cache"                   # <- also relative to this file
+HERE = Path(__file__).parent
+RUBRIC_PATH = HERE / "judge_rubric.md"
+CACHE_DIR = HERE / "judge_cache"
 JUDGE_MODEL = "mistral-small-2603"
 
 
-def load_rubric():                                 # <- new: the only way to get the rubric
+def load_rubric():
     return RUBRIC_PATH.read_text(encoding="utf-8")
 
 
-def cache_key(model, rubric, case, decision, reason):
+def cache_key(model, rubric, case, decision, reason):                  # <- back
     parts = [model, rubric, case["request"], case["evidence"], decision, reason]
     text = "\n---\n".join(parts)
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
@@ -31,7 +31,7 @@ def judge_messages(rubric, case, decision, reason):
     ]
 
 
-def parse_judge_reply(text):
+def parse_judge_reply(text):                                            # <- back
     try:
         data = json.loads(text)
     except json.JSONDecodeError:
@@ -43,8 +43,8 @@ def parse_judge_reply(text):
     return data
 
 
-def judge(client, case, decision, reason, cache_dir=CACHE_DIR):   # <- no rubric parameter
-    rubric = load_rubric()                                        # <- read from file every call
+def judge(client, case, decision, reason, cache_dir=CACHE_DIR):
+    rubric = load_rubric()
     key = cache_key(JUDGE_MODEL, rubric, case, decision, reason)
     path = cache_dir / f"{key}.json"
 
