@@ -1,0 +1,6 @@
+[dataset]
+path = "data/cases.jsonl"
+
+[metrics.pass_rate]
+impl = "pass_rate.py"
+extra_files = ["judge.py", "judge_rubric.md", "data/world.json"]
