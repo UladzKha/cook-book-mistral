@@ -1,0 +1,14 @@
+{
+  "frozen_at": "2026-11-22T16:35:50+00:00",
+  "history": [],
+  "predictions": [
+    {
+      "metric": "pass_rate",
+      "operator": ">=",
+      "value": 0.6
+    }
+  ],
+  "ruler_hash": "a0a83b03f750f2e9e43732dc64c0dee3eb3011c90b401cd44be59066ef0d5178",
+  "spec_path": "oathgate.toml",
+  "version": 1
+}
