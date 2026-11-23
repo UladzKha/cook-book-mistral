@@ -1,5 +1,5 @@
 {
-  "frozen_at": "2026-11-22T16:35:50+00:00",
+  "frozen_at": "2026-11-23T17:40:00+00:00",
   "history": [],
   "predictions": [
     {
@@ -8,7 +8,7 @@
       "value": 0.6
     }
   ],
-  "ruler_hash": "a0a83b03f750f2e9e43732dc64c0dee3eb3011c90b401cd44be59066ef0d5178",
+  "ruler_hash": "6dae4a2c5db0cacc8ba8928f85f9b155b84252f9ac55d0358a80499d2ce8db07",
   "spec_path": "oathgate.toml",
   "version": 1
 }
