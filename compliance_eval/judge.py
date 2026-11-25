@@ -8,13 +8,16 @@ CACHE_DIR = HERE / "judge_cache"
 JUDGE_MODEL = "mistral-small-2603"
 JUDGE_SEED = 13
 
+
 def load_rubric():
     return RUBRIC_PATH.read_text(encoding="utf-8")
 
+
 def cache_key(model, rubric, case, decision, reason):
-    parts = [model, rubric, case["request"], case["evidence"], decision, reason]
+    parts = [model, rubric, case["request"], case["evidence"], decision, reason, str(JUDGE_SEED)]
     text = "\n---\n".join(parts)
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
 
 def rule_names(rubric):
     return [
@@ -22,6 +25,7 @@ def rule_names(rubric):
         for line in rubric.splitlines()
         if line[:1].isdigit()
     ]
+
 
 def judge_messages(rubric, case, decision, reason):
     user_text = (
@@ -34,6 +38,7 @@ def judge_messages(rubric, case, decision, reason):
         {"role": "system", "content": rubric},
         {"role": "user", "content": user_text},
     ]
+
 
 def parse_judge_reply(text, expected_rules):
     try:
@@ -50,13 +55,15 @@ def parse_judge_reply(text, expected_rules):
     data["grounded"] = all(data[rule] for rule in expected_rules)
     return data
 
+
 def judge(client, case, decision, reason, cache_dir=CACHE_DIR):
     rubric = load_rubric()
     key = cache_key(JUDGE_MODEL, rubric, case, decision, reason)
     path = cache_dir / f"{key}.json"
 
     if path.exists():
-        return json.loads(path.read_text(encoding="utf-8"))
+        text = path.read_text(encoding="utf-8")
+        return parse_judge_reply(text, rule_names(rubric))
 
     response = client.chat.complete(
         model=JUDGE_MODEL,

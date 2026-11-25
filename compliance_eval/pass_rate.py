@@ -1,24 +1,26 @@
-from compliance_eval import judge                                    # <- use judge.py
+from compliance_eval import judge
 
 
-def case_passes(client, case, output, cache_dir=judge.CACHE_DIR):    # <- no rubric
+def case_passes(client, case, output, cache_dir=judge.CACHE_DIR):
     decision = output.get("decision")
-    reason = output.get("reason", "")
-
     if decision != case["expected_decision"]:
         return False
 
-    result = judge.judge(client, case, decision, reason, cache_dir=cache_dir)   # <- judge.judge, no rubric
+    reason = output.get("reason")
+    if not isinstance(reason, str):
+        return False
+
+    result = judge.judge(client, case, decision, reason, cache_dir=cache_dir)
     return result["grounded"]
 
 
-def count_passes(client, cases, outputs, cache_dir=judge.CACHE_DIR):          # <- no rubric
+def count_passes(client, cases, outputs, cache_dir=judge.CACHE_DIR):
     n = {"total": 0, "easy": 0, "hard": 0}
     passed = {"total": 0, "easy": 0, "hard": 0}
 
     for case in cases:
         output = outputs.get(case["id"], {})
-        ok = case_passes(client, case, output, cache_dir=cache_dir)          # <- no rubric
+        ok = case_passes(client, case, output, cache_dir=cache_dir)
         for group in ["total", case["difficulty"]]:
             n[group] += 1
             if ok:
@@ -27,8 +29,8 @@ def count_passes(client, cases, outputs, cache_dir=judge.CACHE_DIR):          # 
     return n, passed
 
 
-def pass_rate(client, cases, outputs, cache_dir=judge.CACHE_DIR):            # <- no rubric
-    n, passed = count_passes(client, cases, outputs, cache_dir=cache_dir)    # <- no rubric
+def pass_rate(client, cases, outputs, cache_dir=judge.CACHE_DIR):
+    n, passed = count_passes(client, cases, outputs, cache_dir=cache_dir)
 
     result = {}
     for group in ["total", "easy", "hard"]:
